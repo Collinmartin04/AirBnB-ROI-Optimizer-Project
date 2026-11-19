@@ -1,8 +1,9 @@
+
 # 🏡 Airbnb ROI Optimizer | Nashville Rental Analytics
 
 ### Python • SQL • Machine Learning • Streamlit
 
-[![Launch Live Dashboard](https://img.shields.io/badge/🚀_Launch_Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_APP_URL)
+🌐 **[View Live Dashboard](YOUR_STREAMLIT_APP_URL)**
 
 An interactive data analytics and machine learning project that analyzes Airbnb listings in Nashville, Tennessee, to identify pricing trends, compare neighborhoods, estimate potential rental revenue, and predict nightly listing prices.
 
