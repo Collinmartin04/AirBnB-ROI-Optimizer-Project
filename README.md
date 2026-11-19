@@ -1,71 +1,98 @@
-# 🏡 Airbnb ROI Optimizer – Nashville
+# 🏡 Airbnb ROI Optimizer | Nashville Rental Analytics
 
-This project is a Streamlit dashboard that helps Airbnb hosts and investors **maximize revenue and choose the most profitable neighborhoods** in Nashville, TN. It uses real listing data from Inside Airbnb and provides an interactive tool to simulate earnings based on pricing strategy, room type, and availability.
+### Python • SQL • Machine Learning • Streamlit
 
----
+[![Launch Live Dashboard](https://img.shields.io/badge/🚀_Launch_Live_Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_APP_URL)
 
-## 🚀 Features 
+An interactive data analytics and machine learning project that analyzes Airbnb listings in Nashville, Tennessee, to identify pricing trends, compare neighborhoods, estimate potential rental revenue, and predict nightly listing prices.
 
-- 💰 **Top 10 most profitable neighborhoods** by average monthly revenue
-- 🛏️ **Revenue comparison by room type**
-- 📊 **Interactive ROI calculator** based on nightly price, availability, and occupancy rate
-- 📍 Full summary of revenue and listings across Nashville neighborhoods
-- ✅ Clean, intuitive design — ready to deploy with Streamlit Cloud
+The goal is to turn raw Airbnb data into actionable insights for short-term rental market analysis and investment planning.
 
----
+
+## 🚀 Project Features
+
+- **Interactive Dashboard:** Explore Airbnb listing prices, property types, and neighborhood trends using Streamlit.
+- **Exploratory Data Analysis:** Investigate missing values, outliers, pricing distributions, and market patterns.
+- **SQL Analytics:** Compare neighborhood performance using aggregations, CTEs, and window functions.
+- **Machine Learning:** Predict nightly listing prices using Random Forest regression.
+- **Revenue Simulator:** Estimate potential monthly and annual rental revenue based on pricing, availability, occupancy, and operating expense assumptions.
+
+## 📊 Dataset & Key Findings
+
+**Data Source:** [Inside Airbnb](https://insideairbnb.com/), Nashville, Tennessee
+
+- **9,698** original Airbnb listings across 18 columns.
+- **6,850** listings retained for pricing analysis after removing missing or invalid prices and four potentially anomalous $50,000 hotel listings.
+- **$158** median nightly listing price.
+- **District 2:** Highest median nightly price among neighborhoods with at least 20 valid-priced listings, at $189.
+- **District 17:** Median nightly price of $181 across 880 analyzed listings.
+
+Exploratory analysis also revealed significant pricing outliers, demonstrating the importance of data cleaning and using robust statistics.
+
+## 🤖 Machine Learning Results
+
+Developed and evaluated Random Forest regression models using seven listing features, including neighborhood, room type, review activity, minimum nights, and availability.
+
+| Model | MAE | RMSE |
+|---|---:|---:|
+| Median Baseline | $82.41 | $165.11 |
+| Random Forest | $68.84 | $146.34 |
+| **Log-Target Random Forest** | **$62.89** | **$146.14** |
+
+**Key result:** The log-transformed Random Forest reduced test-set mean absolute error by **23.7%** compared with the baseline.
+
+Additional five-fold cross-validation produced an average MAE of **$68.39**, highlighting the importance of evaluating model reliability across different data splits.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python & Pandas | Data cleaning and analysis |
+| SQLite & SQL | Data querying and aggregation |
+| Scikit-learn | Machine learning and model evaluation |
+| Matplotlib & Seaborn | Exploratory visualizations |
+| Plotly | Interactive dashboard charts |
+| Streamlit | Dashboard development |
+| Jupyter Notebook | Analysis and experimentation |
 
 ## 📂 Project Structure
 
-AirBnB-ROI-Optimizer/
-├── data/
-│ └── processed/
-│ └── nashville_cleaned.csv # Cleaned listing data
-├── src/
-│ └── clean_listings.py # Preprocessing logic
-├── dashboard/
-│ └── app.py # Streamlit dashboard app
-├── notebooks/
-│ └── analysis.ipynb # Optional: EDA and exploration
-├── README.md # You are here
-├── requirements.txt # Python packages
-└── .gitignore
+- `dashboard/app.py` - Interactive Streamlit dashboard
+- `notebooks/` - Data cleaning, EDA, and machine learning experiments
+- `sql/` - SQL queries for neighborhood pricing analysis
+- `models/` - Saved machine learning model
+- `data/processed/` - Cleaned Airbnb dataset
+- `requirements.txt` - Python dependencies
 
----
+The application and project files are currently located within the `AirBnB ROI Optimizer Project` folder.
 
-## 📈 Sample Insights
+## 💻 Running the Project
 
-> 🥇 **District 34** has the highest estimated average monthly revenue: **$5,909.27**
->
-> 🛏️ Entire homes average significantly higher revenue than shared or private rooms
->
-> 📉 Undervalued neighborhoods were found with potential ROI gains over **20%**
+1. Clone this repository:
 
----
+   `git clone https://github.com/Collinmartin04/AirBnB-ROI-Optimizer-Project.git`
 
-## 📦 Tech Stack
+2. Navigate to the application directory:
 
-- Python 3
-- Pandas
-- Streamlit
-- Matplotlib / Seaborn
-- [Inside Airbnb Open Data](http://insideairbnb.com/)
+   `cd "AirBnB-ROI-Optimizer-Project/AirBnB ROI Optimizer Project"`
 
----
+3. Install dependencies:
 
-## 🧪 Getting Started Locally
+   `python -m pip install -r requirements.txt`
 
-### ✅ Step 1: Install dependencies
+4. Launch the Streamlit dashboard:
 
-pip install -r requirements.txt
+   `python -m streamlit run dashboard/app.py`
 
-### ✅ Step 2: Run the app
+5. Open `http://localhost:8501` in your browser.
 
-cd dashboard
-streamlit run app.py
+## ⚠️ Limitations
 
----
+Airbnb prices represent advertised listing rates, not verified booking revenue. Revenue projections rely on user-defined assumptions, and machine learning predictions are less reliable for unusually expensive properties. The analysis should not be treated as guaranteed investment returns.
 
-## 📬 Contact
-Created by: Collin Martin 
-LinkedIn: https://www.linkedin.com/in/collin-martin-6461482b5/
-GitHub: https://github.com/Collinmartin04
+## 👤 Author
+
+**Collin Martin**
+
+- [LinkedIn](https://www.linkedin.com/in/collin-martin-6461482b5/)
+- [GitHub](https://github.com/Collinmartin04)
