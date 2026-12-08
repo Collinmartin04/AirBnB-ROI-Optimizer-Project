@@ -3,7 +3,7 @@
 
 ### Python • SQL • Machine Learning • Streamlit
 
-🌐 **[View Live Dashboard](YOUR_STREAMLIT_APP_URL)**
+🌐 **[View Live Dashboard](https://airbnb-roi-optimizer-project-xjjyvvclhshas2qrdjpp6y.streamlit.app/)**
 
 An interactive data analytics and machine learning project that analyzes Airbnb listings in Nashville, Tennessee, to identify pricing trends, compare neighborhoods, estimate potential rental revenue, and predict nightly listing prices.
 
