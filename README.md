@@ -9,6 +9,23 @@ An interactive data analytics and machine learning project that analyzes Airbnb 
 
 The goal is to turn raw Airbnb data into actionable insights for short-term rental market analysis and investment planning.
 
+## 📸 Dashboard Preview
+
+### Market Overview
+Explore Nashville Airbnb pricing, property types, and market trends.
+
+![Market Overview](assets/Market%20Overview.png)
+
+### Machine Learning Price Prediction
+Predict nightly Airbnb listing prices using a trained Random Forest model.
+
+![Price Prediction](assets/Price%20Predictor.png)
+
+### Neighborhood Analysis
+Compare median and average nightly prices across Nashville neighborhoods.
+
+![Neighborhood Analysis](assets/Neighborhood%20Analysis.png)
+
 
 ## 🚀 Project Features
 
@@ -58,34 +75,44 @@ Additional five-fold cross-validation produced an average MAE of **$68.39**, hig
 
 ## 📂 Project Structure
 
-- `dashboard/app.py` - Interactive Streamlit dashboard
-- `notebooks/` - Data cleaning, EDA, and machine learning experiments
-- `sql/` - SQL queries for neighborhood pricing analysis
-- `models/` - Saved machine learning model
-- `data/processed/` - Cleaned Airbnb dataset
-- `requirements.txt` - Python dependencies
+- `airbnb_roi_optimizer/dashboard/` - Streamlit application
+- `airbnb_roi_optimizer/notebooks/` - Data cleaning, EDA, and machine learning
+- `airbnb_roi_optimizer/sql/` - SQL neighborhood analysis
+- `airbnb_roi_optimizer/models/` - Trained prediction model
+- `airbnb_roi_optimizer/data/processed/` - Cleaned Airbnb dataset
+- `assets/` - Dashboard screenshots
+- `requirements.txt` - Project dependencies
 
-The application and project files are currently located within the `AirBnB ROI Optimizer Project` folder.
+The application and project files are currently located within the `airbnb_roi_optimizer` folder.
 
 ## 💻 Running the Project
 
-1. Clone this repository:
+1. Clone the repository:
 
-   `git clone https://github.com/Collinmartin04/AirBnB-ROI-Optimizer-Project.git`
+   ```bash
+   git clone https://github.com/Collinmartin04/AirBnB-ROI-Optimizer-Project.git
+   ```
 
-2. Navigate to the application directory:
+2. Navigate to the repository:
 
-   `cd "AirBnB-ROI-Optimizer-Project/AirBnB ROI Optimizer Project"`
+   ```bash
+   cd AirBnB-ROI-Optimizer-Project
+   ```
 
 3. Install dependencies:
 
-   `python -m pip install -r requirements.txt`
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
 
 4. Launch the Streamlit dashboard:
 
-   `python -m streamlit run dashboard/app.py`
+   ```bash
+   python -m streamlit run airbnb_roi_optimizer/dashboard/app.py
+   ```
 
 5. Open `http://localhost:8501` in your browser.
+
 
 ## ⚠️ Limitations
 
